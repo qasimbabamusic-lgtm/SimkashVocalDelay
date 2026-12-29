@@ -1,0 +1,44 @@
+SIMKASH VOCAL DELAY — COMPLETE GITHUB CLOUD BUILD PACKAGE
+Brand spelling: SIMKASH (S-I-M-K-A-S-H)
+
+YOU ONLY NEED THIS ONE ZIP DOWNLOAD.
+No Visual Studio, CMake, Git, or JUCE installation is required on your PC.
+
+START FROM A NEW GITHUB REPOSITORY
+1. Download this ZIP and use Windows: right-click > Extract All.
+2. On GitHub, create a new PRIVATE repository named SimkashVocalDelay.
+   Leave "Add a README", .gitignore, and license turned OFF (empty repository).
+3. Open the new repository's Code tab > Add file > Upload files.
+4. Drag the extracted folder named SimkashVocalDelay_Complete_GitHub_Repository
+   into the GitHub upload area. Upload the FOLDER itself so GitHub preserves
+   the folder tree, including the hidden-by-convention .github folder.
+5. Before committing, make sure the upload list includes BOTH:
+      CMakeLists.txt
+      .github/workflows/windows-vst3-build.yml
+   It should also include Source, Assets, Docs, README.md, and this file.
+6. Click Commit changes and commit directly to main.
+7. Open the Actions tab. "Build Simkash Vocal Delay VST3" should start
+   automatically. Do NOT click "Create a new workflow" and do NOT upload
+   this ZIP as a ZIP file into the repository.
+8. When the run succeeds (green tick), open the run and download the artifact:
+   Simkash-Vocal-Delay-Windows-x64-VST3
+9. Extract the artifact. Copy the complete "Simkash Vocal Delay.vst3" folder to:
+   C:\Program Files\Common Files\VST3
+   Then rescan plugins in your DAW.
+
+WHY EXTRACT FIRST?
+GitHub Actions only discovers workflow YAML files stored in the repository at
+.github/workflows/*.yml. It cannot run a workflow hidden inside an uploaded ZIP.
+This package already contains the workflow in the correct path. Extracting and
+uploading the whole folder means you do not need to create or paste any YAML.
+
+IMPORTANT PROJECT STATUS
+- This is a development source package, not a compiled/verified VST3 yet.
+- The CMake project includes juce_generate_juce_header() to address the
+  previous missing JuceHeader.h error.
+- The next GitHub Actions run is the actual Windows compile test. Other compiler
+  errors may still be revealed during that run and will need their own fixes.
+- The AI Analyzer currently uses a research-informed rules/knowledge system;
+  it is NOT a trained neural-network model yet.
+- The reference UI image is included as the design source of truth. The project
+  code has not yet been visually validated against a live DAW build.

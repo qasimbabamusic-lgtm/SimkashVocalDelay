@@ -1,0 +1,84 @@
+{
+  "product": "Simkash Vocal Delay",
+  "brand": "Simkash",
+  "status": "55 distinct research-informed starter profiles are now defined in AI_DELAY_KNOWLEDGE_BASE.json and wired to the preset engine; auditioning and level-matched QA remain pending.",
+  "categories": {
+    "Studio Clean": [
+      "Tight Vocal",
+      "Soft Quarter",
+      "Clean Slap",
+      "Wide Vocal",
+      "Short Echo"
+    ],
+    "Rhythmic Delay": [
+      "Eighth Pulse",
+      "Dotted Bounce",
+      "Triplet Flow",
+      "Sixteenth Rhythm",
+      "Half-Time Echo"
+    ],
+    "Vintage / Analog": [
+      "Warm Tape",
+      "Dark Tape",
+      "BBD Character",
+      "Dusty Cassette",
+      "Saturated Echo"
+    ],
+    "Stereo / Creative": [
+      "Ping Pong",
+      "Wide Offset",
+      "Modulated Space",
+      "Filter Sweep",
+      "Vocal Throw"
+    ],
+    "Pop": [
+      "Airy Pop",
+      "Modern Pop",
+      "Wide Hook",
+      "Soft Pop Echo",
+      "Pop Vocal Throw"
+    ],
+    "Rap": [
+      "Tight Rap",
+      "Rap Slap",
+      "Adlib Throw",
+      "Dark Verse",
+      "Punchy Rap"
+    ],
+    "Hip-Hop": [
+      "Golden Era",
+      "Boom Bap Echo",
+      "Dusty Vocal",
+      "Classic Tape",
+      "Wide Hip-Hop"
+    ],
+    "Trap": [
+      "Triplet Bounce",
+      "Trap Hook",
+      "Fast Adlibs",
+      "Dark Trap",
+      "Stereo Trap"
+    ],
+    "R&B": [
+      "Velvet Vocal",
+      "Warm R&B",
+      "Airy R&B",
+      "Slow Jam",
+      "Wide Harmony"
+    ],
+    "Drill": [
+      "Cold Drill",
+      "Drill Slap",
+      "Dark Drill",
+      "Drill Adlib",
+      "Stereo Drill"
+    ],
+    "Desi / Punjabi": [
+      "Desi Pop",
+      "Punjabi Hook",
+      "Folk Vocal",
+      "Melodic Rap",
+      "Punjabi Throw"
+    ]
+  }
+}

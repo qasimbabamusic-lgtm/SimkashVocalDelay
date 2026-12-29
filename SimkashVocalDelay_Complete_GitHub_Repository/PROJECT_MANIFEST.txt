@@ -1,0 +1,9 @@
+Product: Simkash Vocal Delay
+Brand spelling: Simkash (S-I-M-K-A-S-H)
+Publisher credit: Qasim Baba Music
+Version: 0.2.2 CMake JUCE header generation fix
+UI source of truth: Assets/Original_UI_Reference.webp (user supplied)
+Framework: JUCE 9.0.7
+Language: C++17
+Primary format: Windows x64 VST3
+Cloud build: GitHub Actions on windows-2022 (Visual Studio 2022 + CMake preinstalled)

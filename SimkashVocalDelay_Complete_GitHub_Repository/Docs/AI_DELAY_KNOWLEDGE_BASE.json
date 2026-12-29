@@ -1,0 +1,3472 @@
+{
+  "product": "Simkash Vocal Delay",
+  "version": "0.2.0-ai-knowledge-base",
+  "status": "Research-informed heuristic starting profiles; not a trained ML classifier and not a universal set of genre rules.",
+  "timing_reference": {
+    "formula_ms": "quarter_note_ms = 60000 / BPM; other note values are proportional to quarter-note duration.",
+    "common_choices": [
+      {
+        "name": "1/4",
+        "division_index": 4,
+        "quarter_note_multiplier": 1.0
+      },
+      {
+        "name": "1/8",
+        "division_index": 7,
+        "quarter_note_multiplier": 0.5
+      },
+      {
+        "name": "1/8 dotted",
+        "division_index": 8,
+        "quarter_note_multiplier": 0.75
+      },
+      {
+        "name": "1/8 triplet",
+        "division_index": 9,
+        "quarter_note_multiplier": 0.3333333333333333
+      },
+      {
+        "name": "1/16",
+        "division_index": 10,
+        "quarter_note_multiplier": 0.25
+      },
+      {
+        "name": "1/16 triplet",
+        "division_index": 12,
+        "quarter_note_multiplier": 0.16666666666666666
+      },
+      {
+        "name": "1/2",
+        "division_index": 1,
+        "quarter_note_multiplier": 2.0
+      },
+      {
+        "name": "free ms",
+        "division_index": 14,
+        "quarter_note_multiplier": null
+      }
+    ],
+    "examples_at_120_bpm_ms": {
+      "1/4": 500,
+      "1/8": 250,
+      "1/8 dotted": 375,
+      "1/8 triplet": 166.67,
+      "1/16": 125,
+      "1/16 triplet": 83.33,
+      "1/2": 1000
+    },
+    "humanization_note": "Short slap/doubling times are normally not locked to a musical grid; use free milliseconds and audition in context."
+  },
+  "profiles": [
+    {
+      "index": 0,
+      "category": "Studio Clean",
+      "name": "Tight Vocal",
+      "timing": {
+        "division_index": 10,
+        "division_name": "1/16",
+        "free_ms": 80
+      },
+      "delay": {
+        "feedback_pct": 12,
+        "insert_mix_pct": 18,
+        "tone_pct": 58,
+        "high_pass_hz": 130,
+        "low_pass_hz": 9000
+      },
+      "modulation": {
+        "rate_hz": 0.2,
+        "depth_pct": 3,
+        "mix_pct": 6
+      },
+      "analog_pct": 0,
+      "wet_eq_gain_db_at_hz": [
+        {
+          "frequency_hz": 120,
+          "gain_db": -1.0,
+          "q": 0.7,
+          "type": 1
+        },
+        {
+          "frequency_hz": 250,
+          "gain_db": -1.0,
+          "q": 0.9,
+          "type": 0
+        },
+        {
+          "frequency_hz": 500,
+          "gain_db": 0,
+          "q": 0.9,
+          "type": 0
+        },
+        {
+          "frequency_hz": 1800,
+          "gain_db": 0,
+          "q": 0.9,
+          "type": 0
+        },
+        {
+          "frequency_hz": 5000,
+          "gain_db": -0.5,
+          "q": 0.9,
+          "type": 0
+        },
+        {
+          "frequency_hz": 10000,
+          "gain_db": -1.0,
+          "q": 0.7,
+          "type": 2
+        }
+      ],
+      "note": "Initial wet-path voicing target. Must be auditioned against isolated vocals and full mixes before release."
+    },
+    {
+      "index": 1,
+      "category": "Studio Clean",
+      "name": "Soft Quarter",
+      "timing": {
+        "division_index": 4,
+        "division_name": "1/4",
+        "free_ms": 500
+      },
+      "delay": {
+        "feedback_pct": 18,
+        "insert_mix_pct": 23,
+        "tone_pct": 60,
+        "high_pass_hz": 110,
+        "low_pass_hz": 10500
+      },
+      "modulation": {
+        "rate_hz": 0.25,
+        "depth_pct": 5,
+        "mix_pct": 10
+      },
+      "analog_pct": 3,
+      "wet_eq_gain_db_at_hz": [
+        {
+          "frequency_hz": 120,
+          "gain_db": -1.0,
+          "q": 0.7,
+          "type": 1
+        },
+        {
+          "frequency_hz": 250,
+          "gain_db": -1.0,
+          "q": 0.9,
+          "type": 0
+        },
+        {
+          "frequency_hz": 500,
+          "gain_db": 0,
+          "q": 0.9,
+          "type": 0
+        },
+        {
+          "frequency_hz": 1800,
+          "gain_db": 0.2,
+          "q": 0.9,
+          "type": 0
+        },
+        {
+          "frequency_hz": 5000,
+          "gain_db": 0.4,
+          "q": 0.9,
+          "type": 0
+        },
+        {
+          "frequency_hz": 10000,
+          "gain_db": -0.5,
+          "q": 0.7,
+          "type": 2
+        }
+      ],
+      "note": "Initial wet-path voicing target. Must be auditioned against isolated vocals and full mixes before release."
+    },
+    {
+      "index": 2,
+      "category": "Studio Clean",
+      "name": "Clean Slap",
+      "timing": {
+        "division_index": 14,
+        "division_name": "Free",
+        "free_ms": 90
+      },
+      "delay": {
+        "feedback_pct": 0,
+        "insert_mix_pct": 18,
+        "tone_pct": 60,
+        "high_pass_hz": 140,
+        "low_pass_hz": 9500
+      },
+      "modulation": {
+        "rate_hz": 0.2,
+        "depth_pct": 2,
+        "mix_pct": 5
+      },
+      "analog_pct": 0,
+      "wet_eq_gain_db_at_hz": [
+        {
+          "frequency_hz": 120,
+          "gain_db": -1.5,
+          "q": 0.7,
+          "type": 1
+        },
+        {
+          "frequency_hz": 250,
+          "gain_db": -1.0,
+          "q": 0.9,
+          "type": 0
+        },
+        {
+          "frequency_hz": 500,
+          "gain_db": 0,
+          "q": 0.9,
+          "type": 0
+        },
+        {
+          "frequency_hz": 1800,
+          "gain_db": 0,
+          "q": 0.9,
+          "type": 0
+        },
+        {
+          "frequency_hz": 5000,
+          "gain_db": -0.5,
+          "q": 0.9,
+          "type": 0
+        },
+        {
+          "frequency_hz": 10000,
+          "gain_db": -1.0,
+          "q": 0.7,
+          "type": 2
+        }
+      ],
+      "note": "Initial wet-path voicing target. Must be auditioned against isolated vocals and full mixes before release."
+    },
+    {
+      "index": 3,
+      "category": "Studio Clean",
+      "name": "Wide Vocal",
+      "timing": {
+        "division_index": 8,
+        "division_name": "1/8D",
+        "free_ms": 375
+      },
+      "delay": {
+        "feedback_pct": 22,
+        "insert_mix_pct": 25,
+        "tone_pct": 56,
+        "high_pass_hz": 120,
+        "low_pass_hz": 10000
+      },
+      "modulation": {
+        "rate_hz": 0.35,
+        "depth_pct": 8,
+        "mix_pct": 14
+      },
+      "analog_pct": 2,
+      "wet_eq_gain_db_at_hz": [
+        {
+          "frequency_hz": 120,
+          "gain_db": -1.0,
+          "q": 0.7,
+          "type": 1
+        },
+        {
+          "frequency_hz": 250,
+          "gain_db": -1.0,
+          "q": 0.9,
+          "type": 0
+        },
+        {
+          "frequency_hz": 500,
+          "gain_db": 0,
+          "q": 0.9,
+          "type": 0
+        },
+        {
+          "frequency_hz": 1800,
+          "gain_db": 0.2,
+          "q": 0.9,
+          "type": 0
+        },
+        {
+          "frequency_hz": 5000,
+          "gain_db": 0.5,
+          "q": 0.9,
+          "type": 0
+        },
+        {
+          "frequency_hz": 10000,
+          "gain_db": -0.5,
+          "q": 0.7,
+          "type": 2
+        }
+      ],
+      "note": "Initial wet-path voicing target. Must be auditioned against isolated vocals and full mixes before release."
+    },
+    {
+      "index": 4,
+      "category": "Studio Clean",
+      "name": "Short Echo",
+      "timing": {
+        "division_index": 7,
+        "division_name": "1/8",
+        "free_ms": 250
+      },
+      "delay": {
+        "feedback_pct": 15,
+        "insert_mix_pct": 20,
+        "tone_pct": 55,
+        "high_pass_hz": 135,
+        "low_pass_hz": 9000
+      },
+      "modulation": {
+        "rate_hz": 0.25,
+        "depth_pct": 4,
+        "mix_pct": 8
+      },
+      "analog_pct": 0,
+      "wet_eq_gain_db_at_hz": [
+        {
+          "frequency_hz": 120,
+          "gain_db": -1.0,
+          "q": 0.7,
+          "type": 1
+        },
+        {
+          "frequency_hz": 250,
+          "gain_db": -1.0,
+          "q": 0.9,
+          "type": 0
+        },
+        {
+          "frequency_hz": 500,
+          "gain_db": 0,
+          "q": 0.9,
+          "type": 0
+        },
+        {
+          "frequency_hz": 1800,
+          "gain_db": 0,
+          "q": 0.9,
+          "type": 0
+        },
+        {
+          "frequency_hz": 5000,
+          "gain_db": 0,
+          "q": 0.9,
+          "type": 0
+        },
+        {
+          "frequency_hz": 10000,
+          "gain_db": -1.0,
+          "q": 0.7,
+          "type": 2
+        }
+      ],
+      "note": "Initial wet-path voicing target. Must be auditioned against isolated vocals and full mixes before release."
+    },
+    {
+      "index": 5,
+      "category": "Rhythmic Delay",
+      "name": "Eighth Pulse",
+      "timing": {
+        "division_index": 7,
+        "division_name": "1/8",
+        "free_ms": 250
+      },
+      "delay": {
+        "feedback_pct": 20,
+        "insert_mix_pct": 22,
+        "tone_pct": 55,
+        "high_pass_hz": 140,
+        "low_pass_hz": 9500
+      },
+      "modulation": {
+        "rate_hz": 0.25,
+        "depth_pct": 5,
+        "mix_pct": 10
+      },
+      "analog_pct": 0,
+      "wet_eq_gain_db_at_hz": [
+        {
+          "frequency_hz": 120,
+          "gain_db": -1,
+          "q": 0.7,
+          "type": 1
+        },
+        {
+          "frequency_hz": 250,
+          "gain_db": -1,
+          "q": 0.9,
+          "type": 0
+        },
+        {
+          "frequency_hz": 500,
+          "gain_db": 0,
+          "q": 0.9,
+          "type": 0
+        },
+        {
+          "frequency_hz": 1800,
+          "gain_db": 0.2,
+          "q": 0.9,
+          "type": 0
+        },
+        {
+          "frequency_hz": 5000,
+          "gain_db": 0.3,
+          "q": 0.9,
+          "type": 0
+        },
+        {
+          "frequency_hz": 10000,
+          "gain_db": -0.8,
+          "q": 0.7,
+          "type": 2
+        }
+      ],
+      "note": "Initial wet-path voicing target. Must be auditioned against isolated vocals and full mixes before release."
+    },
+    {
+      "index": 6,
+      "category": "Rhythmic Delay",
+      "name": "Dotted Bounce",
+      "timing": {
+        "division_index": 8,
+        "division_name": "1/8D",
+        "free_ms": 375
+      },
+      "delay": {
+        "feedback_pct": 26,
+        "insert_mix_pct": 25,
+        "tone_pct": 54,
+        "high_pass_hz": 140,
+        "low_pass_hz": 9000
+      },
+      "modulation": {
+        "rate_hz": 0.35,
+        "depth_pct": 8,
+        "mix_pct": 15
+      },
+      "analog_pct": 2,
+      "wet_eq_gain_db_at_hz": [
+        {
+          "frequency_hz": 120,
+          "gain_db": -1,
+          "q": 0.7,
+          "type": 1
+        },
+        {
+          "frequency_hz": 250,
+          "gain_db": -1,
+          "q": 0.9,
+          "type": 0
+        },
+        {
+          "frequency_hz": 500,
+          "gain_db": 0,
+          "q": 0.9,
+          "type": 0
+        },
+        {
+          "frequency_hz": 1800,
+          "gain_db": 0.2,
+          "q": 0.9,
+          "type": 0
+        },
+        {
+          "frequency_hz": 5000,
+          "gain_db": 0.5,
+          "q": 0.9,
+          "type": 0
+        },
+        {
+          "frequency_hz": 10000,
+          "gain_db": -0.8,
+          "q": 0.7,
+          "type": 2
+        }
+      ],
+      "note": "Initial wet-path voicing target. Must be auditioned against isolated vocals and full mixes before release."
+    },
+    {
+      "index": 7,
+      "category": "Rhythmic Delay",
+      "name": "Triplet Flow",
+      "timing": {
+        "division_index": 9,
+        "division_name": "1/8T",
+        "free_ms": 166.67
+      },
+      "delay": {
+        "feedback_pct": 24,
+        "insert_mix_pct": 24,
+        "tone_pct": 55,
+        "high_pass_hz": 145,
+        "low_pass_hz": 9200
+      },
+      "modulation": {
+        "rate_hz": 0.3,
+        "depth_pct": 7,
+        "mix_pct": 13
+      },
+      "analog_pct": 0,
+      "wet_eq_gain_db_at_hz": [
+        {
+          "frequency_hz": 120,
+          "gain_db": -1,
+          "q": 0.7,
+          "type": 1
+        },
+        {
+          "frequency_hz": 250,
+          "gain_db": -1,
+          "q": 0.9,
+          "type": 0
+        },
+        {
+          "frequency_hz": 500,
+          "gain_db": 0,
+          "q": 0.9,
+          "type": 0
+        },
+        {
+          "frequency_hz": 1800,
+          "gain_db": 0.2,
+          "q": 0.9,
+          "type": 0
+        },
+        {
+          "frequency_hz": 5000,
+          "gain_db": 0.3,
+          "q": 0.9,
+          "type": 0
+        },
+        {
+          "frequency_hz": 10000,
+          "gain_db": -0.8,
+          "q": 0.7,
+          "type": 2
+        }
+      ],
+      "note": "Initial wet-path voicing target. Must be auditioned against isolated vocals and full mixes before release."
+    },
+    {
+      "index": 8,
+      "category": "Rhythmic Delay",
+      "name": "Sixteenth Rhythm",
+      "timing": {
+        "division_index": 10,
+        "division_name": "1/16",
+        "free_ms": 125
+      },
+      "delay": {
+        "feedback_pct": 18,
+        "insert_mix_pct": 19,
+        "tone_pct": 56,
+        "high_pass_hz": 150,
+        "low_pass_hz": 9500
+      },
+      "modulation": {
+        "rate_hz": 0.25,
+        "depth_pct": 4,
+        "mix_pct": 8
+      },
+      "analog_pct": 0,
+      "wet_eq_gain_db_at_hz": [
+        {
+          "frequency_hz": 120,
+          "gain_db": -1,
+          "q": 0.7,
+          "type": 1
+        },
+        {
+          "frequency_hz": 250,
+          "gain_db": -1,
+          "q": 0.9,
+          "type": 0
+        },
+        {
+          "frequency_hz": 500,
+          "gain_db": 0,
+          "q": 0.9,
+          "type": 0
+        },
+        {
+          "frequency_hz": 1800,
+          "gain_db": 0,
+          "q": 0.9,
+          "type": 0
+        },
+        {
+          "frequency_hz": 5000,
+          "gain_db": 0.2,
+          "q": 0.9,
+          "type": 0
+        },
+        {
+          "frequency_hz": 10000,
+          "gain_db": -1,
+          "q": 0.7,
+          "type": 2
+        }
+      ],
+      "note": "Initial wet-path voicing target. Must be auditioned against isolated vocals and full mixes before release."
+    },
+    {
+      "index": 9,
+      "category": "Rhythmic Delay",
+      "name": "Half-Time Echo",
+      "timing": {
+        "division_index": 1,
+        "division_name": "1/2",
+        "free_ms": 1000
+      },
+      "delay": {
+        "feedback_pct": 28,
+        "insert_mix_pct": 28,
+        "tone_pct": 52,
+        "high_pass_hz": 130,
+        "low_pass_hz": 8500
+      },
+      "modulation": {
+        "rate_hz": 0.3,
+        "depth_pct": 6,
+        "mix_pct": 12
+      },
+      "analog_pct": 4,
+      "wet_eq_gain_db_at_hz": [
+        {
+          "frequency_hz": 120,
+          "gain_db": -1.5,
+          "q": 0.7,
+          "type": 1
+        },
+        {
+          "frequency_hz": 250,
+          "gain_db": -1,
+          "q": 0.9,
+          "type": 0
+        },
+        {
+          "frequency_hz": 500,
+          "gain_db": 0,
+          "q": 0.9,
+          "type": 0
+        },
+        {
+          "frequency_hz": 1800,
+          "gain_db": 0.2,
+          "q": 0.9,
+          "type": 0
+        },
+        {
+          "frequency_hz": 5000,
+          "gain_db": 0.3,
+          "q": 0.9,
+          "type": 0
+        },
+        {
+          "frequency_hz": 10000,
+          "gain_db": -0.8,
+          "q": 0.7,
+          "type": 2
+        }
+      ],
+      "note": "Initial wet-path voicing target. Must be auditioned against isolated vocals and full mixes before release."
+    },
+    {
+      "index": 10,
+      "category": "Vintage / Analog",
+      "name": "Warm Tape",
+      "timing": {
+        "division_index": 14,
+        "division_name": "Free",
+        "free_ms": 125
+      },
+      "delay": {
+        "feedback_pct": 18,
+        "insert_mix_pct": 25,
+        "tone_pct": 43,
+        "high_pass_hz": 160,
+        "low_pass_hz": 7500
+      },
+      "modulation": {
+        "rate_hz": 0.25,
+        "depth_pct": 8,
+        "mix_pct": 20
+      },
+      "analog_pct": 25,
+      "wet_eq_gain_db_at_hz": [
+        {
+          "frequency_hz": 120,
+          "gain_db": -1.5,
+          "q": 0.7,
+          "type": 1
+        },
+        {
+          "frequency_hz": 250,
+          "gain_db": -1,
+          "q": 0.9,
+          "type": 0
+        },
+        {
+          "frequency_hz": 500,
+          "gain_db": 0,
+          "q": 0.9,
+          "type": 0
+        },
+        {
+          "frequency_hz": 1800,
+          "gain_db": 0.2,
+          "q": 0.9,
+          "type": 0
+        },
+        {
+          "frequency_hz": 5000,
+          "gain_db": -0.5,
+          "q": 0.9,
+          "type": 0
+        },
+        {
+          "frequency_hz": 10000,
+          "gain_db": -2,
+          "q": 0.7,
+          "type": 2
+        }
+      ],
+      "note": "Initial wet-path voicing target. Must be auditioned against isolated vocals and full mixes before release."
+    },
+    {
+      "index": 11,
+      "category": "Vintage / Analog",
+      "name": "Dark Tape",
+      "timing": {
+        "division_index": 14,
+        "division_name": "Free",
+        "free_ms": 105
+      },
+      "delay": {
+        "feedback_pct": 20,
+        "insert_mix_pct": 22,
+        "tone_pct": 35,
+        "high_pass_hz": 200,
+        "low_pass_hz": 5500
+      },
+      "modulation": {
+        "rate_hz": 0.3,
+        "depth_pct": 10,
+        "mix_pct": 22
+      },
+      "analog_pct": 30,
+      "wet_eq_gain_db_at_hz": [
+        {
+          "frequency_hz": 120,
+          "gain_db": -1.5,
+          "q": 0.7,
+          "type": 1
+        },
+        {
+          "frequency_hz": 250,
+          "gain_db": -1.2,
+          "q": 0.9,
+          "type": 0
+        },
+        {
+          "frequency_hz": 500,
+          "gain_db": -0.3,
+          "q": 0.9,
+          "type": 0
+        },
+        {
+          "frequency_hz": 1800,
+          "gain_db": 0,
+          "q": 0.9,
+          "type": 0
+        },
+        {
+          "frequency_hz": 5000,
+          "gain_db": -1,
+          "q": 0.9,
+          "type": 0
+        },
+        {
+          "frequency_hz": 10000,
+          "gain_db": -2.5,
+          "q": 0.7,
+          "type": 2
+        }
+      ],
+      "note": "Initial wet-path voicing target. Must be auditioned against isolated vocals and full mixes before release."
+    },
+    {
+      "index": 12,
+      "category": "Vintage / Analog",
+      "name": "BBD Character",
+      "timing": {
+        "division_index": 14,
+        "division_name": "Free",
+        "free_ms": 90
+      },
+      "delay": {
+        "feedback_pct": 16,
+        "insert_mix_pct": 24,
+        "tone_pct": 48,
+        "high_pass_hz": 120,
+        "low_pass_hz": 8500
+      },
+      "modulation": {
+        "rate_hz": 0.4,
+        "depth_pct": 12,
+        "mix_pct": 22
+      },
+      "analog_pct": 18,
+      "wet_eq_gain_db_at_hz": [
+        {
+          "frequency_hz": 120,
+          "gain_db": -1.2,
+          "q": 0.7,
+          "type": 1
+        },
+        {
+          "frequency_hz": 250,
+          "gain_db": -0.8,
+          "q": 0.9,
+          "type": 0
+        },
+        {
+          "frequency_hz": 500,
+          "gain_db": 0,
+          "q": 0.9,
+          "type": 0
+        },
+        {
+          "frequency_hz": 1800,
+          "gain_db": 0.2,
+          "q": 0.9,
+          "type": 0
+        },
+        {
+          "frequency_hz": 5000,
+          "gain_db": -0.4,
+          "q": 0.9,
+          "type": 0
+        },
+        {
+          "frequency_hz": 10000,
+          "gain_db": -1.2,
+          "q": 0.7,
+          "type": 2
+        }
+      ],
+      "note": "Initial wet-path voicing target. Must be auditioned against isolated vocals and full mixes before release."
+    },
+    {
+      "index": 13,
+      "category": "Vintage / Analog",
+      "name": "Dusty Cassette",
+      "timing": {
+        "division_index": 14,
+        "division_name": "Free",
+        "free_ms": 140
+      },
+      "delay": {
+        "feedback_pct": 22,
+        "insert_mix_pct": 27,
+        "tone_pct": 37,
+        "high_pass_hz": 180,
+        "low_pass_hz": 6500
+      },
+      "modulation": {
+        "rate_hz": 0.6,
+        "depth_pct": 16,
+        "mix_pct": 25
+      },
+      "analog_pct": 35,
+      "wet_eq_gain_db_at_hz": [
+        {
+          "frequency_hz": 120,
+          "gain_db": -2,
+          "q": 0.7,
+          "type": 1
+        },
+        {
+          "frequency_hz": 250,
+          "gain_db": -1.5,
+          "q": 0.9,
+          "type": 0
+        },
+        {
+          "frequency_hz": 500,
+          "gain_db": -0.4,
+          "q": 0.9,
+          "type": 0
+        },
+        {
+          "frequency_hz": 1800,
+          "gain_db": 0,
+          "q": 0.9,
+          "type": 0
+        },
+        {
+          "frequency_hz": 5000,
+          "gain_db": -1.2,
+          "q": 0.9,
+          "type": 0
+        },
+        {
+          "frequency_hz": 10000,
+          "gain_db": -2.5,
+          "q": 0.7,
+          "type": 2
+        }
+      ],
+      "note": "Initial wet-path voicing target. Must be auditioned against isolated vocals and full mixes before release."
+    },
+    {
+      "index": 14,
+      "category": "Vintage / Analog",
+      "name": "Saturated Echo",
+      "timing": {
+        "division_index": 4,
+        "division_name": "1/4",
+        "free_ms": 500
+      },
+      "delay": {
+        "feedback_pct": 25,
+        "insert_mix_pct": 29,
+        "tone_pct": 42,
+        "high_pass_hz": 160,
+        "low_pass_hz": 7200
+      },
+      "modulation": {
+        "rate_hz": 0.35,
+        "depth_pct": 10,
+        "mix_pct": 20
+      },
+      "analog_pct": 40,
+      "wet_eq_gain_db_at_hz": [
+        {
+          "frequency_hz": 120,
+          "gain_db": -1.5,
+          "q": 0.7,
+          "type": 1
+        },
+        {
+          "frequency_hz": 250,
+          "gain_db": -1,
+          "q": 0.9,
+          "type": 0
+        },
+        {
+          "frequency_hz": 500,
+          "gain_db": 0,
+          "q": 0.9,
+          "type": 0
+        },
+        {
+          "frequency_hz": 1800,
+          "gain_db": 0.3,
+          "q": 0.9,
+          "type": 0
+        },
+        {
+          "frequency_hz": 5000,
+          "gain_db": -0.8,
+          "q": 0.9,
+          "type": 0
+        },
+        {
+          "frequency_hz": 10000,
+          "gain_db": -1.8,
+          "q": 0.7,
+          "type": 2
+        }
+      ],
+      "note": "Initial wet-path voicing target. Must be auditioned against isolated vocals and full mixes before release."
+    },
+    {
+      "index": 15,
+      "category": "Stereo / Creative",
+      "name": "Ping Pong",
+      "timing": {
+        "division_index": 8,
+        "division_name": "1/8D",
+        "free_ms": 375
+      },
+      "delay": {
+        "feedback_pct": 26,
+        "insert_mix_pct": 30,
+        "tone_pct": 52,
+        "high_pass_hz": 150,
+        "low_pass_hz": 9500
+      },
+      "modulation": {
+        "rate_hz": 0.4,
+        "depth_pct": 12,
+        "mix_pct": 24
+      },
+      "analog_pct": 5,
+      "wet_eq_gain_db_at_hz": [
+        {
+          "frequency_hz": 120,
+          "gain_db": -1,
+          "q": 0.7,
+          "type": 1
+        },
+        {
+          "frequency_hz": 250,
+          "gain_db": -0.8,
+          "q": 0.9,
+          "type": 0
+        },
+        {
+          "frequency_hz": 500,
+          "gain_db": 0,
+          "q": 0.9,
+          "type": 0
+        },
+        {
+          "frequency_hz": 1800,
+          "gain_db": 0.3,
+          "q": 0.9,
+          "type": 0
+        },
+        {
+          "frequency_hz": 5000,
+          "gain_db": 0.5,
+          "q": 0.9,
+          "type": 0
+        },
+        {
+          "frequency_hz": 10000,
+          "gain_db": -0.5,
+          "q": 0.7,
+          "type": 2
+        }
+      ],
+      "note": "Initial wet-path voicing target. Must be auditioned against isolated vocals and full mixes before release."
+    },
+    {
+      "index": 16,
+      "category": "Stereo / Creative",
+      "name": "Wide Offset",
+      "timing": {
+        "division_index": 5,
+        "division_name": "1/4D",
+        "free_ms": 750
+      },
+      "delay": {
+        "feedback_pct": 24,
+        "insert_mix_pct": 28,
+        "tone_pct": 54,
+        "high_pass_hz": 130,
+        "low_pass_hz": 10000
+      },
+      "modulation": {
+        "rate_hz": 0.35,
+        "depth_pct": 9,
+        "mix_pct": 18
+      },
+      "analog_pct": 3,
+      "wet_eq_gain_db_at_hz": [
+        {
+          "frequency_hz": 120,
+          "gain_db": -1,
+          "q": 0.7,
+          "type": 1
+        },
+        {
+          "frequency_hz": 250,
+          "gain_db": -0.8,
+          "q": 0.9,
+          "type": 0
+        },
+        {
+          "frequency_hz": 500,
+          "gain_db": 0,
+          "q": 0.9,
+          "type": 0
+        },
+        {
+          "frequency_hz": 1800,
+          "gain_db": 0.3,
+          "q": 0.9,
+          "type": 0
+        },
+        {
+          "frequency_hz": 5000,
+          "gain_db": 0.5,
+          "q": 0.9,
+          "type": 0
+        },
+        {
+          "frequency_hz": 10000,
+          "gain_db": -0.5,
+          "q": 0.7,
+          "type": 2
+        }
+      ],
+      "note": "Initial wet-path voicing target. Must be auditioned against isolated vocals and full mixes before release."
+    },
+    {
+      "index": 17,
+      "category": "Stereo / Creative",
+      "name": "Modulated Space",
+      "timing": {
+        "division_index": 4,
+        "division_name": "1/4",
+        "free_ms": 500
+      },
+      "delay": {
+        "feedback_pct": 30,
+        "insert_mix_pct": 31,
+        "tone_pct": 50,
+        "high_pass_hz": 140,
+        "low_pass_hz": 9000
+      },
+      "modulation": {
+        "rate_hz": 0.65,
+        "depth_pct": 24,
+        "mix_pct": 32
+      },
+      "analog_pct": 8,
+      "wet_eq_gain_db_at_hz": [
+        {
+          "frequency_hz": 120,
+          "gain_db": -1,
+          "q": 0.7,
+          "type": 1
+        },
+        {
+          "frequency_hz": 250,
+          "gain_db": -0.8,
+          "q": 0.9,
+          "type": 0
+        },
+        {
+          "frequency_hz": 500,
+          "gain_db": 0,
+          "q": 0.9,
+          "type": 0
+        },
+        {
+          "frequency_hz": 1800,
+          "gain_db": 0.2,
+          "q": 0.9,
+          "type": 0
+        },
+        {
+          "frequency_hz": 5000,
+          "gain_db": 0.3,
+          "q": 0.9,
+          "type": 0
+        },
+        {
+          "frequency_hz": 10000,
+          "gain_db": -0.8,
+          "q": 0.7,
+          "type": 2
+        }
+      ],
+      "note": "Initial wet-path voicing target. Must be auditioned against isolated vocals and full mixes before release."
+    },
+    {
+      "index": 18,
+      "category": "Stereo / Creative",
+      "name": "Filter Sweep",
+      "timing": {
+        "division_index": 1,
+        "division_name": "1/2",
+        "free_ms": 1000
+      },
+      "delay": {
+        "feedback_pct": 22,
+        "insert_mix_pct": 25,
+        "tone_pct": 45,
+        "high_pass_hz": 180,
+        "low_pass_hz": 7600
+      },
+      "modulation": {
+        "rate_hz": 0.5,
+        "depth_pct": 18,
+        "mix_pct": 25
+      },
+      "analog_pct": 12,
+      "wet_eq_gain_db_at_hz": [
+        {
+          "frequency_hz": 120,
+          "gain_db": -1.5,
+          "q": 0.7,
+          "type": 1
+        },
+        {
+          "frequency_hz": 250,
+          "gain_db": -1,
+          "q": 0.9,
+          "type": 0
+        },
+        {
+          "frequency_hz": 500,
+          "gain_db": 0,
+          "q": 0.9,
+          "type": 0
+        },
+        {
+          "frequency_hz": 1800,
+          "gain_db": -0.3,
+          "q": 0.9,
+          "type": 0
+        },
+        {
+          "frequency_hz": 5000,
+          "gain_db": -1,
+          "q": 0.9,
+          "type": 0
+        },
+        {
+          "frequency_hz": 10000,
+          "gain_db": -2,
+          "q": 0.7,
+          "type": 2
+        }
+      ],
+      "note": "Initial wet-path voicing target. Must be auditioned against isolated vocals and full mixes before release."
+    },
+    {
+      "index": 19,
+      "category": "Stereo / Creative",
+      "name": "Vocal Throw",
+      "timing": {
+        "division_index": 5,
+        "division_name": "1/4D",
+        "free_ms": 750
+      },
+      "delay": {
+        "feedback_pct": 34,
+        "insert_mix_pct": 35,
+        "tone_pct": 50,
+        "high_pass_hz": 150,
+        "low_pass_hz": 9000
+      },
+      "modulation": {
+        "rate_hz": 0.45,
+        "depth_pct": 15,
+        "mix_pct": 26
+      },
+      "analog_pct": 8,
+      "wet_eq_gain_db_at_hz": [
+        {
+          "frequency_hz": 120,
+          "gain_db": -1,
+          "q": 0.7,
+          "type": 1
+        },
+        {
+          "frequency_hz": 250,
+          "gain_db": -0.8,
+          "q": 0.9,
+          "type": 0
+        },
+        {
+          "frequency_hz": 500,
+          "gain_db": 0,
+          "q": 0.9,
+          "type": 0
+        },
+        {
+          "frequency_hz": 1800,
+          "gain_db": 0.3,
+          "q": 0.9,
+          "type": 0
+        },
+        {
+          "frequency_hz": 5000,
+          "gain_db": 0.5,
+          "q": 0.9,
+          "type": 0
+        },
+        {
+          "frequency_hz": 10000,
+          "gain_db": -0.5,
+          "q": 0.7,
+          "type": 2
+        }
+      ],
+      "note": "Initial wet-path voicing target. Must be auditioned against isolated vocals and full mixes before release."
+    },
+    {
+      "index": 20,
+      "category": "Pop",
+      "name": "Airy Pop",
+      "timing": {
+        "division_index": 8,
+        "division_name": "1/8D",
+        "free_ms": 375
+      },
+      "delay": {
+        "feedback_pct": 22,
+        "insert_mix_pct": 24,
+        "tone_pct": 62,
+        "high_pass_hz": 100,
+        "low_pass_hz": 11500
+      },
+      "modulation": {
+        "rate_hz": 0.25,
+        "depth_pct": 6,
+        "mix_pct": 12
+      },
+      "analog_pct": 2,
+      "wet_eq_gain_db_at_hz": [
+        {
+          "frequency_hz": 120,
+          "gain_db": -1,
+          "q": 0.7,
+          "type": 1
+        },
+        {
+          "frequency_hz": 250,
+          "gain_db": -0.8,
+          "q": 0.9,
+          "type": 0
+        },
+        {
+          "frequency_hz": 500,
+          "gain_db": 0,
+          "q": 0.9,
+          "type": 0
+        },
+        {
+          "frequency_hz": 1800,
+          "gain_db": 0.3,
+          "q": 0.9,
+          "type": 0
+        },
+        {
+          "frequency_hz": 5000,
+          "gain_db": 0.7,
+          "q": 0.9,
+          "type": 0
+        },
+        {
+          "frequency_hz": 10000,
+          "gain_db": 0.2,
+          "q": 0.7,
+          "type": 2
+        }
+      ],
+      "note": "Initial wet-path voicing target. Must be auditioned against isolated vocals and full mixes before release."
+    },
+    {
+      "index": 21,
+      "category": "Pop",
+      "name": "Modern Pop",
+      "timing": {
+        "division_index": 4,
+        "division_name": "1/4",
+        "free_ms": 500
+      },
+      "delay": {
+        "feedback_pct": 25,
+        "insert_mix_pct": 27,
+        "tone_pct": 60,
+        "high_pass_hz": 110,
+        "low_pass_hz": 11000
+      },
+      "modulation": {
+        "rate_hz": 0.25,
+        "depth_pct": 6,
+        "mix_pct": 12
+      },
+      "analog_pct": 2,
+      "wet_eq_gain_db_at_hz": [
+        {
+          "frequency_hz": 120,
+          "gain_db": -1,
+          "q": 0.7,
+          "type": 1
+        },
+        {
+          "frequency_hz": 250,
+          "gain_db": -0.8,
+          "q": 0.9,
+          "type": 0
+        },
+        {
+          "frequency_hz": 500,
+          "gain_db": 0,
+          "q": 0.9,
+          "type": 0
+        },
+        {
+          "frequency_hz": 1800,
+          "gain_db": 0.4,
+          "q": 0.9,
+          "type": 0
+        },
+        {
+          "frequency_hz": 5000,
+          "gain_db": 0.5,
+          "q": 0.9,
+          "type": 0
+        },
+        {
+          "frequency_hz": 10000,
+          "gain_db": 0,
+          "q": 0.7,
+          "type": 2
+        }
+      ],
+      "note": "Initial wet-path voicing target. Must be auditioned against isolated vocals and full mixes before release."
+    },
+    {
+      "index": 22,
+      "category": "Pop",
+      "name": "Wide Hook",
+      "timing": {
+        "division_index": 5,
+        "division_name": "1/4D",
+        "free_ms": 750
+      },
+      "delay": {
+        "feedback_pct": 29,
+        "insert_mix_pct": 31,
+        "tone_pct": 58,
+        "high_pass_hz": 110,
+        "low_pass_hz": 10500
+      },
+      "modulation": {
+        "rate_hz": 0.35,
+        "depth_pct": 10,
+        "mix_pct": 18
+      },
+      "analog_pct": 3,
+      "wet_eq_gain_db_at_hz": [
+        {
+          "frequency_hz": 120,
+          "gain_db": -1,
+          "q": 0.7,
+          "type": 1
+        },
+        {
+          "frequency_hz": 250,
+          "gain_db": -0.8,
+          "q": 0.9,
+          "type": 0
+        },
+        {
+          "frequency_hz": 500,
+          "gain_db": 0,
+          "q": 0.9,
+          "type": 0
+        },
+        {
+          "frequency_hz": 1800,
+          "gain_db": 0.4,
+          "q": 0.9,
+          "type": 0
+        },
+        {
+          "frequency_hz": 5000,
+          "gain_db": 0.7,
+          "q": 0.9,
+          "type": 0
+        },
+        {
+          "frequency_hz": 10000,
+          "gain_db": 0,
+          "q": 0.7,
+          "type": 2
+        }
+      ],
+      "note": "Initial wet-path voicing target. Must be auditioned against isolated vocals and full mixes before release."
+    },
+    {
+      "index": 23,
+      "category": "Pop",
+      "name": "Soft Pop Echo",
+      "timing": {
+        "division_index": 7,
+        "division_name": "1/8",
+        "free_ms": 250
+      },
+      "delay": {
+        "feedback_pct": 18,
+        "insert_mix_pct": 21,
+        "tone_pct": 63,
+        "high_pass_hz": 100,
+        "low_pass_hz": 12000
+      },
+      "modulation": {
+        "rate_hz": 0.2,
+        "depth_pct": 4,
+        "mix_pct": 8
+      },
+      "analog_pct": 0,
+      "wet_eq_gain_db_at_hz": [
+        {
+          "frequency_hz": 120,
+          "gain_db": -0.8,
+          "q": 0.7,
+          "type": 1
+        },
+        {
+          "frequency_hz": 250,
+          "gain_db": -0.8,
+          "q": 0.9,
+          "type": 0
+        },
+        {
+          "frequency_hz": 500,
+          "gain_db": 0,
+          "q": 0.9,
+          "type": 0
+        },
+        {
+          "frequency_hz": 1800,
+          "gain_db": 0.2,
+          "q": 0.9,
+          "type": 0
+        },
+        {
+          "frequency_hz": 5000,
+          "gain_db": 0.4,
+          "q": 0.9,
+          "type": 0
+        },
+        {
+          "frequency_hz": 10000,
+          "gain_db": 0,
+          "q": 0.7,
+          "type": 2
+        }
+      ],
+      "note": "Initial wet-path voicing target. Must be auditioned against isolated vocals and full mixes before release."
+    },
+    {
+      "index": 24,
+      "category": "Pop",
+      "name": "Pop Vocal Throw",
+      "timing": {
+        "division_index": 1,
+        "division_name": "1/2",
+        "free_ms": 1000
+      },
+      "delay": {
+        "feedback_pct": 36,
+        "insert_mix_pct": 35,
+        "tone_pct": 57,
+        "high_pass_hz": 120,
+        "low_pass_hz": 10000
+      },
+      "modulation": {
+        "rate_hz": 0.35,
+        "depth_pct": 10,
+        "mix_pct": 18
+      },
+      "analog_pct": 4,
+      "wet_eq_gain_db_at_hz": [
+        {
+          "frequency_hz": 120,
+          "gain_db": -1,
+          "q": 0.7,
+          "type": 1
+        },
+        {
+          "frequency_hz": 250,
+          "gain_db": -0.8,
+          "q": 0.9,
+          "type": 0
+        },
+        {
+          "frequency_hz": 500,
+          "gain_db": 0,
+          "q": 0.9,
+          "type": 0
+        },
+        {
+          "frequency_hz": 1800,
+          "gain_db": 0.3,
+          "q": 0.9,
+          "type": 0
+        },
+        {
+          "frequency_hz": 5000,
+          "gain_db": 0.5,
+          "q": 0.9,
+          "type": 0
+        },
+        {
+          "frequency_hz": 10000,
+          "gain_db": -0.3,
+          "q": 0.7,
+          "type": 2
+        }
+      ],
+      "note": "Initial wet-path voicing target. Must be auditioned against isolated vocals and full mixes before release."
+    },
+    {
+      "index": 25,
+      "category": "Rap",
+      "name": "Tight Rap",
+      "timing": {
+        "division_index": 14,
+        "division_name": "Free",
+        "free_ms": 85
+      },
+      "delay": {
+        "feedback_pct": 12,
+        "insert_mix_pct": 18,
+        "tone_pct": 52,
+        "high_pass_hz": 150,
+        "low_pass_hz": 8000
+      },
+      "modulation": {
+        "rate_hz": 0.15,
+        "depth_pct": 2,
+        "mix_pct": 5
+      },
+      "analog_pct": 2,
+      "wet_eq_gain_db_at_hz": [
+        {
+          "frequency_hz": 120,
+          "gain_db": -1.5,
+          "q": 0.7,
+          "type": 1
+        },
+        {
+          "frequency_hz": 250,
+          "gain_db": -1.2,
+          "q": 0.9,
+          "type": 0
+        },
+        {
+          "frequency_hz": 500,
+          "gain_db": -0.3,
+          "q": 0.9,
+          "type": 0
+        },
+        {
+          "frequency_hz": 1800,
+          "gain_db": 0,
+          "q": 0.9,
+          "type": 0
+        },
+        {
+          "frequency_hz": 5000,
+          "gain_db": -0.8,
+          "q": 0.9,
+          "type": 0
+        },
+        {
+          "frequency_hz": 10000,
+          "gain_db": -1.5,
+          "q": 0.7,
+          "type": 2
+        }
+      ],
+      "note": "Initial wet-path voicing target. Must be auditioned against isolated vocals and full mixes before release."
+    },
+    {
+      "index": 26,
+      "category": "Rap",
+      "name": "Rap Slap",
+      "timing": {
+        "division_index": 14,
+        "division_name": "Free",
+        "free_ms": 105
+      },
+      "delay": {
+        "feedback_pct": 0,
+        "insert_mix_pct": 20,
+        "tone_pct": 50,
+        "high_pass_hz": 150,
+        "low_pass_hz": 7800
+      },
+      "modulation": {
+        "rate_hz": 0.18,
+        "depth_pct": 3,
+        "mix_pct": 6
+      },
+      "analog_pct": 6,
+      "wet_eq_gain_db_at_hz": [
+        {
+          "frequency_hz": 120,
+          "gain_db": -1.5,
+          "q": 0.7,
+          "type": 1
+        },
+        {
+          "frequency_hz": 250,
+          "gain_db": -1.2,
+          "q": 0.9,
+          "type": 0
+        },
+        {
+          "frequency_hz": 500,
+          "gain_db": -0.3,
+          "q": 0.9,
+          "type": 0
+        },
+        {
+          "frequency_hz": 1800,
+          "gain_db": 0,
+          "q": 0.9,
+          "type": 0
+        },
+        {
+          "frequency_hz": 5000,
+          "gain_db": -0.8,
+          "q": 0.9,
+          "type": 0
+        },
+        {
+          "frequency_hz": 10000,
+          "gain_db": -1.5,
+          "q": 0.7,
+          "type": 2
+        }
+      ],
+      "note": "Initial wet-path voicing target. Must be auditioned against isolated vocals and full mixes before release."
+    },
+    {
+      "index": 27,
+      "category": "Rap",
+      "name": "Adlib Throw",
+      "timing": {
+        "division_index": 4,
+        "division_name": "1/4",
+        "free_ms": 500
+      },
+      "delay": {
+        "feedback_pct": 33,
+        "insert_mix_pct": 33,
+        "tone_pct": 50,
+        "high_pass_hz": 150,
+        "low_pass_hz": 8500
+      },
+      "modulation": {
+        "rate_hz": 0.4,
+        "depth_pct": 12,
+        "mix_pct": 20
+      },
+      "analog_pct": 5,
+      "wet_eq_gain_db_at_hz": [
+        {
+          "frequency_hz": 120,
+          "gain_db": -1.5,
+          "q": 0.7,
+          "type": 1
+        },
+        {
+          "frequency_hz": 250,
+          "gain_db": -1,
+          "q": 0.9,
+          "type": 0
+        },
+        {
+          "frequency_hz": 500,
+          "gain_db": 0,
+          "q": 0.9,
+          "type": 0
+        },
+        {
+          "frequency_hz": 1800,
+          "gain_db": 0.2,
+          "q": 0.9,
+          "type": 0
+        },
+        {
+          "frequency_hz": 5000,
+          "gain_db": 0.3,
+          "q": 0.9,
+          "type": 0
+        },
+        {
+          "frequency_hz": 10000,
+          "gain_db": -0.8,
+          "q": 0.7,
+          "type": 2
+        }
+      ],
+      "note": "Initial wet-path voicing target. Must be auditioned against isolated vocals and full mixes before release."
+    },
+    {
+      "index": 28,
+      "category": "Rap",
+      "name": "Dark Verse",
+      "timing": {
+        "division_index": 10,
+        "division_name": "1/16",
+        "free_ms": 125
+      },
+      "delay": {
+        "feedback_pct": 16,
+        "insert_mix_pct": 19,
+        "tone_pct": 42,
+        "high_pass_hz": 180,
+        "low_pass_hz": 6200
+      },
+      "modulation": {
+        "rate_hz": 0.15,
+        "depth_pct": 2,
+        "mix_pct": 5
+      },
+      "analog_pct": 12,
+      "wet_eq_gain_db_at_hz": [
+        {
+          "frequency_hz": 120,
+          "gain_db": -1.8,
+          "q": 0.7,
+          "type": 1
+        },
+        {
+          "frequency_hz": 250,
+          "gain_db": -1.2,
+          "q": 0.9,
+          "type": 0
+        },
+        {
+          "frequency_hz": 500,
+          "gain_db": -0.5,
+          "q": 0.9,
+          "type": 0
+        },
+        {
+          "frequency_hz": 1800,
+          "gain_db": -0.2,
+          "q": 0.9,
+          "type": 0
+        },
+        {
+          "frequency_hz": 5000,
+          "gain_db": -1,
+          "q": 0.9,
+          "type": 0
+        },
+        {
+          "frequency_hz": 10000,
+          "gain_db": -2,
+          "q": 0.7,
+          "type": 2
+        }
+      ],
+      "note": "Initial wet-path voicing target. Must be auditioned against isolated vocals and full mixes before release."
+    },
+    {
+      "index": 29,
+      "category": "Rap",
+      "name": "Punchy Rap",
+      "timing": {
+        "division_index": 7,
+        "division_name": "1/8",
+        "free_ms": 250
+      },
+      "delay": {
+        "feedback_pct": 20,
+        "insert_mix_pct": 22,
+        "tone_pct": 53,
+        "high_pass_hz": 140,
+        "low_pass_hz": 8200
+      },
+      "modulation": {
+        "rate_hz": 0.2,
+        "depth_pct": 4,
+        "mix_pct": 8
+      },
+      "analog_pct": 3,
+      "wet_eq_gain_db_at_hz": [
+        {
+          "frequency_hz": 120,
+          "gain_db": -1.5,
+          "q": 0.7,
+          "type": 1
+        },
+        {
+          "frequency_hz": 250,
+          "gain_db": -1,
+          "q": 0.9,
+          "type": 0
+        },
+        {
+          "frequency_hz": 500,
+          "gain_db": 0,
+          "q": 0.9,
+          "type": 0
+        },
+        {
+          "frequency_hz": 1800,
+          "gain_db": 0.1,
+          "q": 0.9,
+          "type": 0
+        },
+        {
+          "frequency_hz": 5000,
+          "gain_db": -0.7,
+          "q": 0.9,
+          "type": 0
+        },
+        {
+          "frequency_hz": 10000,
+          "gain_db": -1.2,
+          "q": 0.7,
+          "type": 2
+        }
+      ],
+      "note": "Initial wet-path voicing target. Must be auditioned against isolated vocals and full mixes before release."
+    },
+    {
+      "index": 30,
+      "category": "Hip-Hop",
+      "name": "Golden Era",
+      "timing": {
+        "division_index": 14,
+        "division_name": "Free",
+        "free_ms": 95
+      },
+      "delay": {
+        "feedback_pct": 14,
+        "insert_mix_pct": 19,
+        "tone_pct": 44,
+        "high_pass_hz": 165,
+        "low_pass_hz": 7200
+      },
+      "modulation": {
+        "rate_hz": 0.25,
+        "depth_pct": 7,
+        "mix_pct": 14
+      },
+      "analog_pct": 18,
+      "wet_eq_gain_db_at_hz": [
+        {
+          "frequency_hz": 120,
+          "gain_db": -1.8,
+          "q": 0.7,
+          "type": 1
+        },
+        {
+          "frequency_hz": 250,
+          "gain_db": -1.2,
+          "q": 0.9,
+          "type": 0
+        },
+        {
+          "frequency_hz": 500,
+          "gain_db": -0.4,
+          "q": 0.9,
+          "type": 0
+        },
+        {
+          "frequency_hz": 1800,
+          "gain_db": 0,
+          "q": 0.9,
+          "type": 0
+        },
+        {
+          "frequency_hz": 5000,
+          "gain_db": -1,
+          "q": 0.9,
+          "type": 0
+        },
+        {
+          "frequency_hz": 10000,
+          "gain_db": -2,
+          "q": 0.7,
+          "type": 2
+        }
+      ],
+      "note": "Initial wet-path voicing target. Must be auditioned against isolated vocals and full mixes before release."
+    },
+    {
+      "index": 31,
+      "category": "Hip-Hop",
+      "name": "Boom Bap Echo",
+      "timing": {
+        "division_index": 7,
+        "division_name": "1/8",
+        "free_ms": 250
+      },
+      "delay": {
+        "feedback_pct": 20,
+        "insert_mix_pct": 22,
+        "tone_pct": 48,
+        "high_pass_hz": 150,
+        "low_pass_hz": 8000
+      },
+      "modulation": {
+        "rate_hz": 0.25,
+        "depth_pct": 6,
+        "mix_pct": 12
+      },
+      "analog_pct": 12,
+      "wet_eq_gain_db_at_hz": [
+        {
+          "frequency_hz": 120,
+          "gain_db": -1.5,
+          "q": 0.7,
+          "type": 1
+        },
+        {
+          "frequency_hz": 250,
+          "gain_db": -1.2,
+          "q": 0.9,
+          "type": 0
+        },
+        {
+          "frequency_hz": 500,
+          "gain_db": -0.3,
+          "q": 0.9,
+          "type": 0
+        },
+        {
+          "frequency_hz": 1800,
+          "gain_db": 0,
+          "q": 0.9,
+          "type": 0
+        },
+        {
+          "frequency_hz": 5000,
+          "gain_db": -0.7,
+          "q": 0.9,
+          "type": 0
+        },
+        {
+          "frequency_hz": 10000,
+          "gain_db": -1.5,
+          "q": 0.7,
+          "type": 2
+        }
+      ],
+      "note": "Initial wet-path voicing target. Must be auditioned against isolated vocals and full mixes before release."
+    },
+    {
+      "index": 32,
+      "category": "Hip-Hop",
+      "name": "Dusty Vocal",
+      "timing": {
+        "division_index": 14,
+        "division_name": "Free",
+        "free_ms": 125
+      },
+      "delay": {
+        "feedback_pct": 18,
+        "insert_mix_pct": 23,
+        "tone_pct": 40,
+        "high_pass_hz": 180,
+        "low_pass_hz": 6500
+      },
+      "modulation": {
+        "rate_hz": 0.4,
+        "depth_pct": 12,
+        "mix_pct": 20
+      },
+      "analog_pct": 24,
+      "wet_eq_gain_db_at_hz": [
+        {
+          "frequency_hz": 120,
+          "gain_db": -2,
+          "q": 0.7,
+          "type": 1
+        },
+        {
+          "frequency_hz": 250,
+          "gain_db": -1.5,
+          "q": 0.9,
+          "type": 0
+        },
+        {
+          "frequency_hz": 500,
+          "gain_db": -0.5,
+          "q": 0.9,
+          "type": 0
+        },
+        {
+          "frequency_hz": 1800,
+          "gain_db": -0.2,
+          "q": 0.9,
+          "type": 0
+        },
+        {
+          "frequency_hz": 5000,
+          "gain_db": -1.2,
+          "q": 0.9,
+          "type": 0
+        },
+        {
+          "frequency_hz": 10000,
+          "gain_db": -2.2,
+          "q": 0.7,
+          "type": 2
+        }
+      ],
+      "note": "Initial wet-path voicing target. Must be auditioned against isolated vocals and full mixes before release."
+    },
+    {
+      "index": 33,
+      "category": "Hip-Hop",
+      "name": "Classic Tape",
+      "timing": {
+        "division_index": 4,
+        "division_name": "1/4",
+        "free_ms": 500
+      },
+      "delay": {
+        "feedback_pct": 22,
+        "insert_mix_pct": 25,
+        "tone_pct": 42,
+        "high_pass_hz": 170,
+        "low_pass_hz": 7000
+      },
+      "modulation": {
+        "rate_hz": 0.3,
+        "depth_pct": 9,
+        "mix_pct": 18
+      },
+      "analog_pct": 28,
+      "wet_eq_gain_db_at_hz": [
+        {
+          "frequency_hz": 120,
+          "gain_db": -1.8,
+          "q": 0.7,
+          "type": 1
+        },
+        {
+          "frequency_hz": 250,
+          "gain_db": -1.3,
+          "q": 0.9,
+          "type": 0
+        },
+        {
+          "frequency_hz": 500,
+          "gain_db": -0.4,
+          "q": 0.9,
+          "type": 0
+        },
+        {
+          "frequency_hz": 1800,
+          "gain_db": 0,
+          "q": 0.9,
+          "type": 0
+        },
+        {
+          "frequency_hz": 5000,
+          "gain_db": -1,
+          "q": 0.9,
+          "type": 0
+        },
+        {
+          "frequency_hz": 10000,
+          "gain_db": -2,
+          "q": 0.7,
+          "type": 2
+        }
+      ],
+      "note": "Initial wet-path voicing target. Must be auditioned against isolated vocals and full mixes before release."
+    },
+    {
+      "index": 34,
+      "category": "Hip-Hop",
+      "name": "Wide Hip-Hop",
+      "timing": {
+        "division_index": 8,
+        "division_name": "1/8D",
+        "free_ms": 375
+      },
+      "delay": {
+        "feedback_pct": 25,
+        "insert_mix_pct": 27,
+        "tone_pct": 48,
+        "high_pass_hz": 145,
+        "low_pass_hz": 8200
+      },
+      "modulation": {
+        "rate_hz": 0.35,
+        "depth_pct": 10,
+        "mix_pct": 18
+      },
+      "analog_pct": 12,
+      "wet_eq_gain_db_at_hz": [
+        {
+          "frequency_hz": 120,
+          "gain_db": -1.5,
+          "q": 0.7,
+          "type": 1
+        },
+        {
+          "frequency_hz": 250,
+          "gain_db": -1,
+          "q": 0.9,
+          "type": 0
+        },
+        {
+          "frequency_hz": 500,
+          "gain_db": 0,
+          "q": 0.9,
+          "type": 0
+        },
+        {
+          "frequency_hz": 1800,
+          "gain_db": 0.2,
+          "q": 0.9,
+          "type": 0
+        },
+        {
+          "frequency_hz": 5000,
+          "gain_db": -0.5,
+          "q": 0.9,
+          "type": 0
+        },
+        {
+          "frequency_hz": 10000,
+          "gain_db": -1.2,
+          "q": 0.7,
+          "type": 2
+        }
+      ],
+      "note": "Initial wet-path voicing target. Must be auditioned against isolated vocals and full mixes before release."
+    },
+    {
+      "index": 35,
+      "category": "Trap",
+      "name": "Triplet Bounce",
+      "timing": {
+        "division_index": 9,
+        "division_name": "1/8T",
+        "free_ms": 166.67
+      },
+      "delay": {
+        "feedback_pct": 25,
+        "insert_mix_pct": 26,
+        "tone_pct": 52,
+        "high_pass_hz": 150,
+        "low_pass_hz": 8500
+      },
+      "modulation": {
+        "rate_hz": 0.3,
+        "depth_pct": 8,
+        "mix_pct": 15
+      },
+      "analog_pct": 3,
+      "wet_eq_gain_db_at_hz": [
+        {
+          "frequency_hz": 120,
+          "gain_db": -1.2,
+          "q": 0.7,
+          "type": 1
+        },
+        {
+          "frequency_hz": 250,
+          "gain_db": -1,
+          "q": 0.9,
+          "type": 0
+        },
+        {
+          "frequency_hz": 500,
+          "gain_db": 0,
+          "q": 0.9,
+          "type": 0
+        },
+        {
+          "frequency_hz": 1800,
+          "gain_db": 0.2,
+          "q": 0.9,
+          "type": 0
+        },
+        {
+          "frequency_hz": 5000,
+          "gain_db": 0.2,
+          "q": 0.9,
+          "type": 0
+        },
+        {
+          "frequency_hz": 10000,
+          "gain_db": -0.8,
+          "q": 0.7,
+          "type": 2
+        }
+      ],
+      "note": "Initial wet-path voicing target. Must be auditioned against isolated vocals and full mixes before release."
+    },
+    {
+      "index": 36,
+      "category": "Trap",
+      "name": "Trap Hook",
+      "timing": {
+        "division_index": 8,
+        "division_name": "1/8D",
+        "free_ms": 375
+      },
+      "delay": {
+        "feedback_pct": 29,
+        "insert_mix_pct": 30,
+        "tone_pct": 55,
+        "high_pass_hz": 140,
+        "low_pass_hz": 9000
+      },
+      "modulation": {
+        "rate_hz": 0.35,
+        "depth_pct": 10,
+        "mix_pct": 18
+      },
+      "analog_pct": 4,
+      "wet_eq_gain_db_at_hz": [
+        {
+          "frequency_hz": 120,
+          "gain_db": -1.2,
+          "q": 0.7,
+          "type": 1
+        },
+        {
+          "frequency_hz": 250,
+          "gain_db": -0.8,
+          "q": 0.9,
+          "type": 0
+        },
+        {
+          "frequency_hz": 500,
+          "gain_db": 0,
+          "q": 0.9,
+          "type": 0
+        },
+        {
+          "frequency_hz": 1800,
+          "gain_db": 0.3,
+          "q": 0.9,
+          "type": 0
+        },
+        {
+          "frequency_hz": 5000,
+          "gain_db": 0.5,
+          "q": 0.9,
+          "type": 0
+        },
+        {
+          "frequency_hz": 10000,
+          "gain_db": -0.5,
+          "q": 0.7,
+          "type": 2
+        }
+      ],
+      "note": "Initial wet-path voicing target. Must be auditioned against isolated vocals and full mixes before release."
+    },
+    {
+      "index": 37,
+      "category": "Trap",
+      "name": "Fast Adlibs",
+      "timing": {
+        "division_index": 12,
+        "division_name": "1/16T",
+        "free_ms": 83.33
+      },
+      "delay": {
+        "feedback_pct": 22,
+        "insert_mix_pct": 23,
+        "tone_pct": 50,
+        "high_pass_hz": 155,
+        "low_pass_hz": 8500
+      },
+      "modulation": {
+        "rate_hz": 0.25,
+        "depth_pct": 6,
+        "mix_pct": 12
+      },
+      "analog_pct": 2,
+      "wet_eq_gain_db_at_hz": [
+        {
+          "frequency_hz": 120,
+          "gain_db": -1.3,
+          "q": 0.7,
+          "type": 1
+        },
+        {
+          "frequency_hz": 250,
+          "gain_db": -1,
+          "q": 0.9,
+          "type": 0
+        },
+        {
+          "frequency_hz": 500,
+          "gain_db": 0,
+          "q": 0.9,
+          "type": 0
+        },
+        {
+          "frequency_hz": 1800,
+          "gain_db": 0.2,
+          "q": 0.9,
+          "type": 0
+        },
+        {
+          "frequency_hz": 5000,
+          "gain_db": 0.3,
+          "q": 0.9,
+          "type": 0
+        },
+        {
+          "frequency_hz": 10000,
+          "gain_db": -0.8,
+          "q": 0.7,
+          "type": 2
+        }
+      ],
+      "note": "Initial wet-path voicing target. Must be auditioned against isolated vocals and full mixes before release."
+    },
+    {
+      "index": 38,
+      "category": "Trap",
+      "name": "Dark Trap",
+      "timing": {
+        "division_index": 10,
+        "division_name": "1/16",
+        "free_ms": 125
+      },
+      "delay": {
+        "feedback_pct": 18,
+        "insert_mix_pct": 20,
+        "tone_pct": 40,
+        "high_pass_hz": 190,
+        "low_pass_hz": 6200
+      },
+      "modulation": {
+        "rate_hz": 0.18,
+        "depth_pct": 4,
+        "mix_pct": 8
+      },
+      "analog_pct": 14,
+      "wet_eq_gain_db_at_hz": [
+        {
+          "frequency_hz": 120,
+          "gain_db": -1.8,
+          "q": 0.7,
+          "type": 1
+        },
+        {
+          "frequency_hz": 250,
+          "gain_db": -1.3,
+          "q": 0.9,
+          "type": 0
+        },
+        {
+          "frequency_hz": 500,
+          "gain_db": -0.4,
+          "q": 0.9,
+          "type": 0
+        },
+        {
+          "frequency_hz": 1800,
+          "gain_db": -0.1,
+          "q": 0.9,
+          "type": 0
+        },
+        {
+          "frequency_hz": 5000,
+          "gain_db": -1,
+          "q": 0.9,
+          "type": 0
+        },
+        {
+          "frequency_hz": 10000,
+          "gain_db": -2,
+          "q": 0.7,
+          "type": 2
+        }
+      ],
+      "note": "Initial wet-path voicing target. Must be auditioned against isolated vocals and full mixes before release."
+    },
+    {
+      "index": 39,
+      "category": "Trap",
+      "name": "Stereo Trap",
+      "timing": {
+        "division_index": 5,
+        "division_name": "1/4D",
+        "free_ms": 750
+      },
+      "delay": {
+        "feedback_pct": 30,
+        "insert_mix_pct": 32,
+        "tone_pct": 52,
+        "high_pass_hz": 145,
+        "low_pass_hz": 8800
+      },
+      "modulation": {
+        "rate_hz": 0.45,
+        "depth_pct": 16,
+        "mix_pct": 24
+      },
+      "analog_pct": 5,
+      "wet_eq_gain_db_at_hz": [
+        {
+          "frequency_hz": 120,
+          "gain_db": -1.2,
+          "q": 0.7,
+          "type": 1
+        },
+        {
+          "frequency_hz": 250,
+          "gain_db": -0.8,
+          "q": 0.9,
+          "type": 0
+        },
+        {
+          "frequency_hz": 500,
+          "gain_db": 0,
+          "q": 0.9,
+          "type": 0
+        },
+        {
+          "frequency_hz": 1800,
+          "gain_db": 0.3,
+          "q": 0.9,
+          "type": 0
+        },
+        {
+          "frequency_hz": 5000,
+          "gain_db": 0.6,
+          "q": 0.9,
+          "type": 0
+        },
+        {
+          "frequency_hz": 10000,
+          "gain_db": -0.5,
+          "q": 0.7,
+          "type": 2
+        }
+      ],
+      "note": "Initial wet-path voicing target. Must be auditioned against isolated vocals and full mixes before release."
+    },
+    {
+      "index": 40,
+      "category": "R&B",
+      "name": "Velvet Vocal",
+      "timing": {
+        "division_index": 4,
+        "division_name": "1/4",
+        "free_ms": 500
+      },
+      "delay": {
+        "feedback_pct": 26,
+        "insert_mix_pct": 28,
+        "tone_pct": 54,
+        "high_pass_hz": 105,
+        "low_pass_hz": 9500
+      },
+      "modulation": {
+        "rate_hz": 0.3,
+        "depth_pct": 10,
+        "mix_pct": 18
+      },
+      "analog_pct": 8,
+      "wet_eq_gain_db_at_hz": [
+        {
+          "frequency_hz": 120,
+          "gain_db": -1.2,
+          "q": 0.7,
+          "type": 1
+        },
+        {
+          "frequency_hz": 250,
+          "gain_db": -0.8,
+          "q": 0.9,
+          "type": 0
+        },
+        {
+          "frequency_hz": 500,
+          "gain_db": 0,
+          "q": 0.9,
+          "type": 0
+        },
+        {
+          "frequency_hz": 1800,
+          "gain_db": 0.4,
+          "q": 0.9,
+          "type": 0
+        },
+        {
+          "frequency_hz": 5000,
+          "gain_db": 0.5,
+          "q": 0.9,
+          "type": 0
+        },
+        {
+          "frequency_hz": 10000,
+          "gain_db": 0,
+          "q": 0.7,
+          "type": 2
+        }
+      ],
+      "note": "Initial wet-path voicing target. Must be auditioned against isolated vocals and full mixes before release."
+    },
+    {
+      "index": 41,
+      "category": "R&B",
+      "name": "Warm R&B",
+      "timing": {
+        "division_index": 8,
+        "division_name": "1/8D",
+        "free_ms": 375
+      },
+      "delay": {
+        "feedback_pct": 28,
+        "insert_mix_pct": 29,
+        "tone_pct": 48,
+        "high_pass_hz": 130,
+        "low_pass_hz": 9000
+      },
+      "modulation": {
+        "rate_hz": 0.35,
+        "depth_pct": 12,
+        "mix_pct": 20
+      },
+      "analog_pct": 14,
+      "wet_eq_gain_db_at_hz": [
+        {
+          "frequency_hz": 120,
+          "gain_db": -1.5,
+          "q": 0.7,
+          "type": 1
+        },
+        {
+          "frequency_hz": 250,
+          "gain_db": -1,
+          "q": 0.9,
+          "type": 0
+        },
+        {
+          "frequency_hz": 500,
+          "gain_db": 0,
+          "q": 0.9,
+          "type": 0
+        },
+        {
+          "frequency_hz": 1800,
+          "gain_db": 0.3,
+          "q": 0.9,
+          "type": 0
+        },
+        {
+          "frequency_hz": 5000,
+          "gain_db": 0.2,
+          "q": 0.9,
+          "type": 0
+        },
+        {
+          "frequency_hz": 10000,
+          "gain_db": -0.8,
+          "q": 0.7,
+          "type": 2
+        }
+      ],
+      "note": "Initial wet-path voicing target. Must be auditioned against isolated vocals and full mixes before release."
+    },
+    {
+      "index": 42,
+      "category": "R&B",
+      "name": "Airy R&B",
+      "timing": {
+        "division_index": 5,
+        "division_name": "1/4D",
+        "free_ms": 750
+      },
+      "delay": {
+        "feedback_pct": 25,
+        "insert_mix_pct": 28,
+        "tone_pct": 65,
+        "high_pass_hz": 90,
+        "low_pass_hz": 12000
+      },
+      "modulation": {
+        "rate_hz": 0.3,
+        "depth_pct": 9,
+        "mix_pct": 17
+      },
+      "analog_pct": 3,
+      "wet_eq_gain_db_at_hz": [
+        {
+          "frequency_hz": 120,
+          "gain_db": -1,
+          "q": 0.7,
+          "type": 1
+        },
+        {
+          "frequency_hz": 250,
+          "gain_db": -0.7,
+          "q": 0.9,
+          "type": 0
+        },
+        {
+          "frequency_hz": 500,
+          "gain_db": 0,
+          "q": 0.9,
+          "type": 0
+        },
+        {
+          "frequency_hz": 1800,
+          "gain_db": 0.4,
+          "q": 0.9,
+          "type": 0
+        },
+        {
+          "frequency_hz": 5000,
+          "gain_db": 0.7,
+          "q": 0.9,
+          "type": 0
+        },
+        {
+          "frequency_hz": 10000,
+          "gain_db": 0.3,
+          "q": 0.7,
+          "type": 2
+        }
+      ],
+      "note": "Initial wet-path voicing target. Must be auditioned against isolated vocals and full mixes before release."
+    },
+    {
+      "index": 43,
+      "category": "R&B",
+      "name": "Slow Jam",
+      "timing": {
+        "division_index": 1,
+        "division_name": "1/2",
+        "free_ms": 1000
+      },
+      "delay": {
+        "feedback_pct": 32,
+        "insert_mix_pct": 32,
+        "tone_pct": 50,
+        "high_pass_hz": 120,
+        "low_pass_hz": 8500
+      },
+      "modulation": {
+        "rate_hz": 0.4,
+        "depth_pct": 14,
+        "mix_pct": 24
+      },
+      "analog_pct": 12,
+      "wet_eq_gain_db_at_hz": [
+        {
+          "frequency_hz": 120,
+          "gain_db": -1.5,
+          "q": 0.7,
+          "type": 1
+        },
+        {
+          "frequency_hz": 250,
+          "gain_db": -1,
+          "q": 0.9,
+          "type": 0
+        },
+        {
+          "frequency_hz": 500,
+          "gain_db": 0,
+          "q": 0.9,
+          "type": 0
+        },
+        {
+          "frequency_hz": 1800,
+          "gain_db": 0.3,
+          "q": 0.9,
+          "type": 0
+        },
+        {
+          "frequency_hz": 5000,
+          "gain_db": 0.5,
+          "q": 0.9,
+          "type": 0
+        },
+        {
+          "frequency_hz": 10000,
+          "gain_db": -0.8,
+          "q": 0.7,
+          "type": 2
+        }
+      ],
+      "note": "Initial wet-path voicing target. Must be auditioned against isolated vocals and full mixes before release."
+    },
+    {
+      "index": 44,
+      "category": "R&B",
+      "name": "Wide Harmony",
+      "timing": {
+        "division_index": 7,
+        "division_name": "1/8",
+        "free_ms": 250
+      },
+      "delay": {
+        "feedback_pct": 22,
+        "insert_mix_pct": 26,
+        "tone_pct": 58,
+        "high_pass_hz": 100,
+        "low_pass_hz": 10500
+      },
+      "modulation": {
+        "rate_hz": 0.45,
+        "depth_pct": 15,
+        "mix_pct": 24
+      },
+      "analog_pct": 4,
+      "wet_eq_gain_db_at_hz": [
+        {
+          "frequency_hz": 120,
+          "gain_db": -1,
+          "q": 0.7,
+          "type": 1
+        },
+        {
+          "frequency_hz": 250,
+          "gain_db": -0.8,
+          "q": 0.9,
+          "type": 0
+        },
+        {
+          "frequency_hz": 500,
+          "gain_db": 0,
+          "q": 0.9,
+          "type": 0
+        },
+        {
+          "frequency_hz": 1800,
+          "gain_db": 0.3,
+          "q": 0.9,
+          "type": 0
+        },
+        {
+          "frequency_hz": 5000,
+          "gain_db": 0.6,
+          "q": 0.9,
+          "type": 0
+        },
+        {
+          "frequency_hz": 10000,
+          "gain_db": 0,
+          "q": 0.7,
+          "type": 2
+        }
+      ],
+      "note": "Initial wet-path voicing target. Must be auditioned against isolated vocals and full mixes before release."
+    },
+    {
+      "index": 45,
+      "category": "Drill",
+      "name": "Cold Drill",
+      "timing": {
+        "division_index": 10,
+        "division_name": "1/16",
+        "free_ms": 125
+      },
+      "delay": {
+        "feedback_pct": 16,
+        "insert_mix_pct": 19,
+        "tone_pct": 43,
+        "high_pass_hz": 180,
+        "low_pass_hz": 6500
+      },
+      "modulation": {
+        "rate_hz": 0.15,
+        "depth_pct": 3,
+        "mix_pct": 6
+      },
+      "analog_pct": 10,
+      "wet_eq_gain_db_at_hz": [
+        {
+          "frequency_hz": 120,
+          "gain_db": -1.8,
+          "q": 0.7,
+          "type": 1
+        },
+        {
+          "frequency_hz": 250,
+          "gain_db": -1.3,
+          "q": 0.9,
+          "type": 0
+        },
+        {
+          "frequency_hz": 500,
+          "gain_db": -0.5,
+          "q": 0.9,
+          "type": 0
+        },
+        {
+          "frequency_hz": 1800,
+          "gain_db": -0.1,
+          "q": 0.9,
+          "type": 0
+        },
+        {
+          "frequency_hz": 5000,
+          "gain_db": -1,
+          "q": 0.9,
+          "type": 0
+        },
+        {
+          "frequency_hz": 10000,
+          "gain_db": -2,
+          "q": 0.7,
+          "type": 2
+        }
+      ],
+      "note": "Initial wet-path voicing target. Must be auditioned against isolated vocals and full mixes before release."
+    },
+    {
+      "index": 46,
+      "category": "Drill",
+      "name": "Drill Slap",
+      "timing": {
+        "division_index": 14,
+        "division_name": "Free",
+        "free_ms": 90
+      },
+      "delay": {
+        "feedback_pct": 0,
+        "insert_mix_pct": 19,
+        "tone_pct": 48,
+        "high_pass_hz": 165,
+        "low_pass_hz": 7500
+      },
+      "modulation": {
+        "rate_hz": 0.15,
+        "depth_pct": 2,
+        "mix_pct": 5
+      },
+      "analog_pct": 8,
+      "wet_eq_gain_db_at_hz": [
+        {
+          "frequency_hz": 120,
+          "gain_db": -1.5,
+          "q": 0.7,
+          "type": 1
+        },
+        {
+          "frequency_hz": 250,
+          "gain_db": -1.2,
+          "q": 0.9,
+          "type": 0
+        },
+        {
+          "frequency_hz": 500,
+          "gain_db": -0.3,
+          "q": 0.9,
+          "type": 0
+        },
+        {
+          "frequency_hz": 1800,
+          "gain_db": 0,
+          "q": 0.9,
+          "type": 0
+        },
+        {
+          "frequency_hz": 5000,
+          "gain_db": -0.8,
+          "q": 0.9,
+          "type": 0
+        },
+        {
+          "frequency_hz": 10000,
+          "gain_db": -1.6,
+          "q": 0.7,
+          "type": 2
+        }
+      ],
+      "note": "Initial wet-path voicing target. Must be auditioned against isolated vocals and full mixes before release."
+    },
+    {
+      "index": 47,
+      "category": "Drill",
+      "name": "Dark Drill",
+      "timing": {
+        "division_index": 7,
+        "division_name": "1/8",
+        "free_ms": 250
+      },
+      "delay": {
+        "feedback_pct": 20,
+        "insert_mix_pct": 22,
+        "tone_pct": 40,
+        "high_pass_hz": 190,
+        "low_pass_hz": 6200
+      },
+      "modulation": {
+        "rate_hz": 0.2,
+        "depth_pct": 5,
+        "mix_pct": 9
+      },
+      "analog_pct": 16,
+      "wet_eq_gain_db_at_hz": [
+        {
+          "frequency_hz": 120,
+          "gain_db": -2,
+          "q": 0.7,
+          "type": 1
+        },
+        {
+          "frequency_hz": 250,
+          "gain_db": -1.4,
+          "q": 0.9,
+          "type": 0
+        },
+        {
+          "frequency_hz": 500,
+          "gain_db": -0.5,
+          "q": 0.9,
+          "type": 0
+        },
+        {
+          "frequency_hz": 1800,
+          "gain_db": -0.2,
+          "q": 0.9,
+          "type": 0
+        },
+        {
+          "frequency_hz": 5000,
+          "gain_db": -1.2,
+          "q": 0.9,
+          "type": 0
+        },
+        {
+          "frequency_hz": 10000,
+          "gain_db": -2.2,
+          "q": 0.7,
+          "type": 2
+        }
+      ],
+      "note": "Initial wet-path voicing target. Must be auditioned against isolated vocals and full mixes before release."
+    },
+    {
+      "index": 48,
+      "category": "Drill",
+      "name": "Drill Adlib",
+      "timing": {
+        "division_index": 4,
+        "division_name": "1/4",
+        "free_ms": 500
+      },
+      "delay": {
+        "feedback_pct": 30,
+        "insert_mix_pct": 30,
+        "tone_pct": 47,
+        "high_pass_hz": 160,
+        "low_pass_hz": 7800
+      },
+      "modulation": {
+        "rate_hz": 0.35,
+        "depth_pct": 11,
+        "mix_pct": 20
+      },
+      "analog_pct": 10,
+      "wet_eq_gain_db_at_hz": [
+        {
+          "frequency_hz": 120,
+          "gain_db": -1.8,
+          "q": 0.7,
+          "type": 1
+        },
+        {
+          "frequency_hz": 250,
+          "gain_db": -1.1,
+          "q": 0.9,
+          "type": 0
+        },
+        {
+          "frequency_hz": 500,
+          "gain_db": -0.2,
+          "q": 0.9,
+          "type": 0
+        },
+        {
+          "frequency_hz": 1800,
+          "gain_db": 0.1,
+          "q": 0.9,
+          "type": 0
+        },
+        {
+          "frequency_hz": 5000,
+          "gain_db": -0.7,
+          "q": 0.9,
+          "type": 0
+        },
+        {
+          "frequency_hz": 10000,
+          "gain_db": -1.4,
+          "q": 0.7,
+          "type": 2
+        }
+      ],
+      "note": "Initial wet-path voicing target. Must be auditioned against isolated vocals and full mixes before release."
+    },
+    {
+      "index": 49,
+      "category": "Drill",
+      "name": "Stereo Drill",
+      "timing": {
+        "division_index": 8,
+        "division_name": "1/8D",
+        "free_ms": 375
+      },
+      "delay": {
+        "feedback_pct": 25,
+        "insert_mix_pct": 27,
+        "tone_pct": 50,
+        "high_pass_hz": 155,
+        "low_pass_hz": 8200
+      },
+      "modulation": {
+        "rate_hz": 0.4,
+        "depth_pct": 13,
+        "mix_pct": 22
+      },
+      "analog_pct": 7,
+      "wet_eq_gain_db_at_hz": [
+        {
+          "frequency_hz": 120,
+          "gain_db": -1.5,
+          "q": 0.7,
+          "type": 1
+        },
+        {
+          "frequency_hz": 250,
+          "gain_db": -1,
+          "q": 0.9,
+          "type": 0
+        },
+        {
+          "frequency_hz": 500,
+          "gain_db": 0,
+          "q": 0.9,
+          "type": 0
+        },
+        {
+          "frequency_hz": 1800,
+          "gain_db": 0.2,
+          "q": 0.9,
+          "type": 0
+        },
+        {
+          "frequency_hz": 5000,
+          "gain_db": -0.5,
+          "q": 0.9,
+          "type": 0
+        },
+        {
+          "frequency_hz": 10000,
+          "gain_db": -1.2,
+          "q": 0.7,
+          "type": 2
+        }
+      ],
+      "note": "Initial wet-path voicing target. Must be auditioned against isolated vocals and full mixes before release."
+    },
+    {
+      "index": 50,
+      "category": "Desi / Punjabi",
+      "name": "Desi Pop",
+      "timing": {
+        "division_index": 4,
+        "division_name": "1/4",
+        "free_ms": 500
+      },
+      "delay": {
+        "feedback_pct": 24,
+        "insert_mix_pct": 27,
+        "tone_pct": 58,
+        "high_pass_hz": 115,
+        "low_pass_hz": 10500
+      },
+      "modulation": {
+        "rate_hz": 0.3,
+        "depth_pct": 8,
+        "mix_pct": 16
+      },
+      "analog_pct": 4,
+      "wet_eq_gain_db_at_hz": [
+        {
+          "frequency_hz": 120,
+          "gain_db": -1,
+          "q": 0.7,
+          "type": 1
+        },
+        {
+          "frequency_hz": 250,
+          "gain_db": -0.8,
+          "q": 0.9,
+          "type": 0
+        },
+        {
+          "frequency_hz": 500,
+          "gain_db": 0,
+          "q": 0.9,
+          "type": 0
+        },
+        {
+          "frequency_hz": 1800,
+          "gain_db": 0.3,
+          "q": 0.9,
+          "type": 0
+        },
+        {
+          "frequency_hz": 5000,
+          "gain_db": 0.6,
+          "q": 0.9,
+          "type": 0
+        },
+        {
+          "frequency_hz": 10000,
+          "gain_db": 0,
+          "q": 0.7,
+          "type": 2
+        }
+      ],
+      "note": "Initial wet-path voicing target. Must be auditioned against isolated vocals and full mixes before release."
+    },
+    {
+      "index": 51,
+      "category": "Desi / Punjabi",
+      "name": "Punjabi Hook",
+      "timing": {
+        "division_index": 8,
+        "division_name": "1/8D",
+        "free_ms": 375
+      },
+      "delay": {
+        "feedback_pct": 28,
+        "insert_mix_pct": 30,
+        "tone_pct": 56,
+        "high_pass_hz": 120,
+        "low_pass_hz": 10000
+      },
+      "modulation": {
+        "rate_hz": 0.35,
+        "depth_pct": 10,
+        "mix_pct": 18
+      },
+      "analog_pct": 5,
+      "wet_eq_gain_db_at_hz": [
+        {
+          "frequency_hz": 120,
+          "gain_db": -1,
+          "q": 0.7,
+          "type": 1
+        },
+        {
+          "frequency_hz": 250,
+          "gain_db": -0.8,
+          "q": 0.9,
+          "type": 0
+        },
+        {
+          "frequency_hz": 500,
+          "gain_db": 0,
+          "q": 0.9,
+          "type": 0
+        },
+        {
+          "frequency_hz": 1800,
+          "gain_db": 0.3,
+          "q": 0.9,
+          "type": 0
+        },
+        {
+          "frequency_hz": 5000,
+          "gain_db": 0.5,
+          "q": 0.9,
+          "type": 0
+        },
+        {
+          "frequency_hz": 10000,
+          "gain_db": -0.2,
+          "q": 0.7,
+          "type": 2
+        }
+      ],
+      "note": "Initial wet-path voicing target. Must be auditioned against isolated vocals and full mixes before release."
+    },
+    {
+      "index": 52,
+      "category": "Desi / Punjabi",
+      "name": "Folk Vocal",
+      "timing": {
+        "division_index": 1,
+        "division_name": "1/2",
+        "free_ms": 1000
+      },
+      "delay": {
+        "feedback_pct": 25,
+        "insert_mix_pct": 27,
+        "tone_pct": 52,
+        "high_pass_hz": 105,
+        "low_pass_hz": 9500
+      },
+      "modulation": {
+        "rate_hz": 0.25,
+        "depth_pct": 7,
+        "mix_pct": 14
+      },
+      "analog_pct": 12,
+      "wet_eq_gain_db_at_hz": [
+        {
+          "frequency_hz": 120,
+          "gain_db": -1.2,
+          "q": 0.7,
+          "type": 1
+        },
+        {
+          "frequency_hz": 250,
+          "gain_db": -0.8,
+          "q": 0.9,
+          "type": 0
+        },
+        {
+          "frequency_hz": 500,
+          "gain_db": 0,
+          "q": 0.9,
+          "type": 0
+        },
+        {
+          "frequency_hz": 1800,
+          "gain_db": 0.2,
+          "q": 0.9,
+          "type": 0
+        },
+        {
+          "frequency_hz": 5000,
+          "gain_db": 0.2,
+          "q": 0.9,
+          "type": 0
+        },
+        {
+          "frequency_hz": 10000,
+          "gain_db": -0.7,
+          "q": 0.7,
+          "type": 2
+        }
+      ],
+      "note": "Initial wet-path voicing target. Must be auditioned against isolated vocals and full mixes before release."
+    },
+    {
+      "index": 53,
+      "category": "Desi / Punjabi",
+      "name": "Melodic Rap",
+      "timing": {
+        "division_index": 7,
+        "division_name": "1/8",
+        "free_ms": 250
+      },
+      "delay": {
+        "feedback_pct": 21,
+        "insert_mix_pct": 23,
+        "tone_pct": 55,
+        "high_pass_hz": 140,
+        "low_pass_hz": 9000
+      },
+      "modulation": {
+        "rate_hz": 0.25,
+        "depth_pct": 7,
+        "mix_pct": 13
+      },
+      "analog_pct": 4,
+      "wet_eq_gain_db_at_hz": [
+        {
+          "frequency_hz": 120,
+          "gain_db": -1.2,
+          "q": 0.7,
+          "type": 1
+        },
+        {
+          "frequency_hz": 250,
+          "gain_db": -1,
+          "q": 0.9,
+          "type": 0
+        },
+        {
+          "frequency_hz": 500,
+          "gain_db": 0,
+          "q": 0.9,
+          "type": 0
+        },
+        {
+          "frequency_hz": 1800,
+          "gain_db": 0.2,
+          "q": 0.9,
+          "type": 0
+        },
+        {
+          "frequency_hz": 5000,
+          "gain_db": 0.3,
+          "q": 0.9,
+          "type": 0
+        },
+        {
+          "frequency_hz": 10000,
+          "gain_db": -0.7,
+          "q": 0.7,
+          "type": 2
+        }
+      ],
+      "note": "Initial wet-path voicing target. Must be auditioned against isolated vocals and full mixes before release."
+    },
+    {
+      "index": 54,
+      "category": "Desi / Punjabi",
+      "name": "Punjabi Throw",
+      "timing": {
+        "division_index": 5,
+        "division_name": "1/4D",
+        "free_ms": 750
+      },
+      "delay": {
+        "feedback_pct": 34,
+        "insert_mix_pct": 34,
+        "tone_pct": 54,
+        "high_pass_hz": 125,
+        "low_pass_hz": 9500
+      },
+      "modulation": {
+        "rate_hz": 0.4,
+        "depth_pct": 13,
+        "mix_pct": 22
+      },
+      "analog_pct": 6,
+      "wet_eq_gain_db_at_hz": [
+        {
+          "frequency_hz": 120,
+          "gain_db": -1,
+          "q": 0.7,
+          "type": 1
+        },
+        {
+          "frequency_hz": 250,
+          "gain_db": -0.8,
+          "q": 0.9,
+          "type": 0
+        },
+        {
+          "frequency_hz": 500,
+          "gain_db": 0,
+          "q": 0.9,
+          "type": 0
+        },
+        {
+          "frequency_hz": 1800,
+          "gain_db": 0.3,
+          "q": 0.9,
+          "type": 0
+        },
+        {
+          "frequency_hz": 5000,
+          "gain_db": 0.5,
+          "q": 0.9,
+          "type": 0
+        },
+        {
+          "frequency_hz": 10000,
+          "gain_db": -0.3,
+          "q": 0.7,
+          "type": 2
+        }
+      ],
+      "note": "Initial wet-path voicing target. Must be auditioned against isolated vocals and full mixes before release."
+    }
+  ]
+}
